@@ -1,17 +1,29 @@
-# DocuMind v2.0
-AI-assisted Python learning project for Ismatullayev Kamronbek.
-Offline TXT, Markdown and PDF text analytics, keyword frequencies, line search and JSON export. Scanned PDFs require separate OCR.
+# DocuMind V2.0
 
-## Run
-Python 3.10+. Install pypdf for PDF support.
+Ismatullayev Kamronbek uchun sun’iy intellekt yordamida tayyorlangan o‘quv loyihasi.
+
+## Loyiha haqida
+
+TXT, Markdown va PDF hujjatlaridan so‘zlar, kalit so‘zlar va izlangan satrlarni topish.
+
+## Ishga tushirish
+
+Python 3.10+.
+
 ```bash
 pip install pypdf
 python documind_v2.py document.pdf --find Python --output report.json
+```
+
+## Foydalanish
+Skanerlangan PDF hujjatlar uchun alohida OCR kerak.
+
+## Fayllar tuzilishi
+document_reader.py — o‘qish; document_analysis.py — tahlil; document_search.py — qidiruv; document_report.py — hisobot; documind_v2.py — terminal dasturi.
+
+## Sinov
+```bash
 python -m unittest discover -v
 ```
 
-## Modules
-document_reader.py reads files; document_analysis.py computes statistics;
-document_search.py searches lines; document_report.py exports JSON;
-documind_v2.py provides the CLI; test_documind_v2.py checks logic.
-Original code remains available.
+Avvalgi versiya fayllari saqlangan.
